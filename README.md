@@ -20,7 +20,10 @@ History of internet and practice HTML/CSS repo
 * [W3Schools HTML](https://www.w3schools.com/html/) – Change **content**: look up any tag.
 * [W3Schools CSS](https://www.w3schools.com/css/) – Change **style**: look up colors, fonts, borders, and more.
 * [Coolors](https://coolors.co/) – Pick colors and copy their hex codes.
+* [Retro GIFs (Are.na)](https://www.are.na/round/retro-gifs) – Early web GIFs.
 * [90s Backgrounds](https://pixelmoondust.neocities.org/archives/archivedtiles/backgroundsindex) – Tiled backgrounds.
+
+
 ---
 
 ## Try These (any order)
@@ -32,7 +35,7 @@ Save after each change and watch your page update.
 2. Rewrite one `<p>` paragraph in your own words.
 3. Add **bold** or *italic* text with `<b>` or `<i>`.
 4. Change where a link goes by editing the `href="..."` in an `<a>` tag.
-5. Swap an image by changing the `src="..."` in an `<img>` tag (try a GIF from Gifcities).
+5. Swap an image by changing the `src="..."` in an `<img>` tag (try a GIF from Retro GIFs). To get a GIF's link, right-click it, choose **Open image in new tab**, and copy the address from the top bar.
 6. Make text scroll, 1999-style: `<marquee>Welcome to my page!</marquee>`
 
 **CSS** (in the `.css` file)
@@ -46,7 +49,7 @@ Save after each change and watch your page update.
 
 ## Extra Challenges
 
-Done with the list above? Try these. Use the links below to figure them out.
+Done with the list above? Try these. Use the Links section to figure them out.
 
 **HTML** (in `index.html`)
 
