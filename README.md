@@ -20,7 +20,6 @@ History of internet and practice HTML/CSS repo
 * [W3Schools HTML](https://www.w3schools.com/html/) – Change **content**: look up any tag.
 * [W3Schools CSS](https://www.w3schools.com/css/) – Change **style**: look up colors, fonts, borders, and more.
 * [Coolors](https://coolors.co/) – Pick colors and copy their hex codes.
-* [Gifcities](https://gifcities.org/) – Early web GIFs.
 * [90s Backgrounds](https://pixelmoondust.neocities.org/archives/archivedtiles/backgroundsindex) – Tiled backgrounds.
 ---
 
